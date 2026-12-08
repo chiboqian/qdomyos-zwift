@@ -1186,7 +1186,7 @@ ApplicationWindow {
         id: popupLicense
          enabled: rootItem.licensePopupVisible
          onEnabledChanged: { if(rootItem.licensePopupVisible) popupLicense.open() }
-         onClosed: { Qt.openUrlExternally("https://www.patreon.com/bePatron?u=45290147"); Qt.callLater(Qt.quit); }
+         onClosed: {  }
         classicWidth: 580
         classicHeight: 230
         classicLabelWidth: 570
