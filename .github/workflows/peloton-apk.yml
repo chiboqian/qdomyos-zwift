@@ -75,7 +75,6 @@ jobs:
           #define SMTP_SERVER ""
           #define INTERVALSICU_CLIENT_ID ""
           #define INTERVALSICU_CLIENT_SECRET ""
-          #define LICENSE
           EOF
           echo "" >> inner_templates/googlemaps/cesium-key.js
           cd ..
